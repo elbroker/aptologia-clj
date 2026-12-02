@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.elbroker</groupId>
+  <artifactId>aptologia-datos</artifactId>
+  <version>2026.11.1</version>
+  <name>aptologia-datos</name>
+  <description>Catálogo de datasets abiertos de Aptología (vivienda en Colombia, CC BY 4.0) con la URL canónica de cada dataset en aptologia.com.</description>
+  <url>https://www.aptologia.com/datos</url>
+  <licenses>
+    <license>
+      <name>Creative Commons Attribution 4.0 International</name>
+      <url>https://creativecommons.org/licenses/by/4.0/</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Aptología</name>
+      <email>mauro@aptologia.com</email>
+      <url>https://www.aptologia.com</url>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/elbroker/aptologia-clj</url>
+    <connection>scm:git:https://github.com/elbroker/aptologia-clj.git</connection>
+  </scm>
+</project>
